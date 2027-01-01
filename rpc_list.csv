@@ -81,3 +81,4 @@ endpoint,version,asn_id,network,country,isp
 185.209.177.209:8899,"1.10.39",396356,185.209.177.0/24,Brazil,"LATITUDE-SH, BR"
 186.233.186.149:8899,"1.10.40",262287,186.233.186.0/23,Brazil,"Latitude.sh LTDA, BR"
 185.209.176.49:8899,"1.10.39",396356,185.209.176.0/24,Brazil,"LATITUDE-SH, BR"
+84.32.223.78:8899,"4.5.2",0,84.32.223.0/24,Germany,"Cherry Servers, DE"
